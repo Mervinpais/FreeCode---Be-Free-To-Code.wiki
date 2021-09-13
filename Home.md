@@ -3,3 +3,5 @@
 (I am losing my sanity with 100s of bugs 😄)
 
 The FreeCode is a free IDE for the language Win14# based on C# for intermediate devs...
+
+Use The navigation panel for more info
