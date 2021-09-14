@@ -1,7 +1,8 @@
 # Win14#, What is it?
 
-### IMPORTANT NOTE:
-### This Name might need to get changed to due legal reasons with Microsoft's trademark of "Windows" and the tagline "Win" so it might be rebranded for legal sake
+IMPORTANT NOTE:
+This Name has been changed to due legal reasons with Microsoft's trademark of "Windows" and the tagline "Win" so it had to be rebranded for legal sake
+the originally name was Win14#
 
 Win14# is a safe, simple programming language in development and it has been halted since I'm making a game but I'm coming back to it soon
 
