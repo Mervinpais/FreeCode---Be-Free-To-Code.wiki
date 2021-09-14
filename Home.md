@@ -2,6 +2,6 @@
 
 (I am losing my sanity 😄)
 
-The FreeCode is a free IDE for the language Win14# based on C# for intermediate devs...
+The FreeCode is a free IDE for the language S14C# based on C# for intermediate devs...
 
 Use The navigation panel for more info
